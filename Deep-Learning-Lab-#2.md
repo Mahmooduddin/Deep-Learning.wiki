@@ -6,12 +6,16 @@
 
 ## [Lab2_train.py](https://gist.github.com/Mahmooduddin/f101c729bcc7d21059ca05be178250ed)
 
+### Pycharm result
 ### ![Pycharm result](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-pycharm-output.PNG)
 
+### Tensorboard Graph
 ### ![Tensorboard Graph](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-graph.PNG)
 
+### Tensorboard Scalars
 ### ![Tensorboard Scalars](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-Scalars111.PNG)
 
+### Tensorboard Distribution
 ### ![Tensorboard Distribution](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2_distribution.PNG)
 
 ### ![Tensorboard Histogram](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-histogram.PNG)
