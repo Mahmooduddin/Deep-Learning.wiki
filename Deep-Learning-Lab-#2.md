@@ -18,5 +18,6 @@
 ### Tensorboard Distribution
 ### ![Tensorboard Distribution](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2_distribution.PNG)
 
+### Tensorboard Histogram
 ### ![Tensorboard Histogram](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-histogram.PNG)
 
