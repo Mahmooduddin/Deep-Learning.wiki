@@ -5,3 +5,14 @@
 ## [Lab2_eval.py](https://gist.github.com/Mahmooduddin/5dd6865f98d9f8c7177b975a13b45bc4)
 
 ## [Lab2_train.py](https://gist.github.com/Mahmooduddin/f101c729bcc7d21059ca05be178250ed)
+
+### ![Pycharm result](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-pycharm-output.PNG)
+
+### ![Tensorboard Graph](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-graph.PNG)
+
+### ![Tensorboard Scalars](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-Scalars111.PNG)
+
+### ![Tensorboard Distribution](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2_distribution.PNG)
+
+### ![Tensorboard Histogram](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_Lab2/lab2-histogram.PNG)
+
