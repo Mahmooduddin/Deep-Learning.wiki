@@ -25,3 +25,6 @@
         self.epsilon_decay = 0.997
         self.learning_rate = 0.001
 
+### New result
+
+![new_result](https://github.com/Mahmooduddin/Deep-Learning/blob/master/DL_CIE7/new_Score.png)
